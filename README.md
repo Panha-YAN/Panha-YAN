@@ -1,6 +1,6 @@
-# Hi, I'm Panha 👋
+# 👋 Welcome to My Portfolio!
 
-### Year 1 Information and Digital Technology (IDT) Student in CADT
+Hi, I'm Panha, a Year 1 Information and Digital Technology (IDT) student at CADT
 
 I'm a first-year university student studying **Telecommunications and Networking**, with a specialization in **Cybersecurity**.
 
