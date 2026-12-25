@@ -1,4 +1,4 @@
-# Hi, I'm [Panha] 👋
+# Hi, I'm Panha 👋
 
 ### Year 1 Information and Digital Technology (IDT) Student in CADT
 
